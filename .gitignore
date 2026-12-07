@@ -1,0 +1,24 @@
+# Dependencies & build
+node_modules/
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Juice Shop runtime / SQLite temp
+data/juiceshop.sqlite
+ftp/*.pdf
+
+# Cypress artifacts (chỉ commit các bằng chứng chọn lọc vào evidence/)
+cypress/videos/
+cypress/screenshots/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
+~$*.docx
+~$*.xlsx
