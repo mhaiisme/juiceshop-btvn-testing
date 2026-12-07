@@ -1,0 +1,2411 @@
+{
+  "summary": {
+    "routes/*.ts": {
+      "files": 61,
+      "exported_units": 112,
+      "model_setters_hooks": 0,
+      "internal_top_helpers": 27,
+      "files_with_0_exported_units": []
+    },
+    "lib/*.ts": {
+      "files": 14,
+      "exported_units": 82,
+      "model_setters_hooks": 0,
+      "internal_top_helpers": 14,
+      "files_with_0_exported_units": [
+        "lib/config.types.ts",
+        "lib/logger.ts"
+      ]
+    },
+    "models/*.ts": {
+      "files": 21,
+      "exported_units": 20,
+      "model_setters_hooks": 9,
+      "internal_top_helpers": 0,
+      "files_with_0_exported_units": [
+        "models/index.ts"
+      ]
+    },
+    "server.ts": {
+      "files": 1,
+      "exported_units": 2,
+      "model_setters_hooks": 0,
+      "internal_top_helpers": 1,
+      "files_with_0_exported_units": []
+    },
+    "lib/startup/*.ts (outside nyc.include)": {
+      "files": 10,
+      "exported_units": 27,
+      "model_setters_hooks": 0,
+      "internal_top_helpers": 13,
+      "files_with_0_exported_units": []
+    }
+  },
+  "details": {
+    "routes/*.ts": [
+      {
+        "file": "routes/2fa.ts",
+        "loc": 182,
+        "exported_units": [
+          {
+            "name": "disable",
+            "line": 179,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "verify",
+            "line": 180,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "status",
+            "line": 181,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "setup",
+            "line": 182,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/address.ts",
+        "loc": 36,
+        "exported_units": [
+          {
+            "name": "getAddress",
+            "line": 9,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "getAddressById",
+            "line": 16,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "delAddressById",
+            "line": 27,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/angular.ts",
+        "loc": 19,
+        "exported_units": [
+          {
+            "name": "serveAngularClient",
+            "line": 11,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/appConfiguration.ts",
+        "loc": 13,
+        "exported_units": [
+          {
+            "name": "retrieveAppConfiguration",
+            "line": 9,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/appVersion.ts",
+        "loc": 17,
+        "exported_units": [
+          {
+            "name": "retrieveAppVersion",
+            "line": 11,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/authenticatedUsers.ts",
+        "loc": 37,
+        "exported_units": [
+          {
+            "name": "retrieveUserList",
+            "line": 37,
+            "kind": "export default arrow"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/b2bOrder.ts",
+        "loc": 46,
+        "exported_units": [
+          {
+            "name": "b2bOrder",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/basket.ts",
+        "loc": 36,
+        "exported_units": [
+          {
+            "name": "retrieveBasket",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/basketItems.ts",
+        "loc": 100,
+        "exported_units": [
+          {
+            "name": "addBasketItem",
+            "line": 19,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "quantityCheckBeforeBasketItemAddition",
+            "line": 57,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "quantityCheckBeforeBasketItemUpdate",
+            "line": 65,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "quantityCheck",
+            "line": 84
+          }
+        ]
+      },
+      {
+        "file": "routes/captcha.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "captchas.verifyCaptcha",
+            "line": 36,
+            "kind": "attached export method"
+          },
+          {
+            "name": "captchas",
+            "line": 10,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/changePassword.ts",
+        "loc": 49,
+        "exported_units": [
+          {
+            "name": "changePassword",
+            "line": 14,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/chatbot.ts",
+        "loc": 248,
+        "exported_units": [
+          {
+            "name": "initialize",
+            "line": 27,
+            "kind": "export function"
+          },
+          {
+            "name": "status",
+            "line": 158,
+            "kind": "export const fn"
+          },
+          {
+            "name": "process",
+            "line": 206,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "processQuery",
+            "line": 50
+          },
+          {
+            "name": "setUserName",
+            "line": 128
+          },
+          {
+            "name": "getUserFromJwt",
+            "line": 238
+          }
+        ]
+      },
+      {
+        "file": "routes/checkKeys.ts",
+        "loc": 42,
+        "exported_units": [
+          {
+            "name": "checkKeys",
+            "line": 7,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "nftUnlocked",
+            "line": 34,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/continueCode.ts",
+        "loc": 52,
+        "exported_units": [
+          {
+            "name": "continueCode",
+            "line": 14,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "continueCodeFindIt",
+            "line": 28,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "continueCodeFixIt",
+            "line": 41,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/countryMapping.ts",
+        "loc": 23,
+        "exported_units": [
+          {
+            "name": "countryMapping",
+            "line": 9,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/coupon.ts",
+        "loc": 35,
+        "exported_units": [
+          {
+            "name": "applyCoupon",
+            "line": 11,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/createProductReviews.ts",
+        "loc": 31,
+        "exported_units": [
+          {
+            "name": "productReviews",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/currentUser.ts",
+        "loc": 32,
+        "exported_units": [
+          {
+            "name": "retrieveLoggedInUser",
+            "line": 13,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/dataErasure.ts",
+        "loc": 96,
+        "exported_units": [
+          {
+            "name": "router.get('/')",
+            "line": 18,
+            "kind": "express router handler"
+          },
+          {
+            "name": "router.post('/')",
+            "line": 54,
+            "kind": "express router handler"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/dataExport.ts",
+        "loc": 115,
+        "exported_units": [
+          {
+            "name": "dataExport",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/delivery.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "getDeliveryMethods",
+            "line": 11,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "getDeliveryMethod",
+            "line": 32,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/deluxe.ts",
+        "loc": 69,
+        "exported_units": [
+          {
+            "name": "upgradeToDeluxe",
+            "line": 16,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "deluxeMembershipStatus",
+            "line": 59,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/easterEgg.ts",
+        "loc": 17,
+        "exported_units": [
+          {
+            "name": "serveEasterEgg",
+            "line": 12,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/fileServer.ts",
+        "loc": 55,
+        "exported_units": [
+          {
+            "name": "servePublicFiles",
+            "line": 14,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/fileUpload.ts",
+        "loc": 111,
+        "exported_units": [
+          {
+            "name": "ensureFileIsPassed",
+            "line": 18,
+            "kind": "module.exports = { fn }"
+          },
+          {
+            "name": "handleZipFileUpload",
+            "line": 24,
+            "kind": "module.exports = { fn }"
+          },
+          {
+            "name": "checkUploadSize",
+            "line": 57,
+            "kind": "module.exports = { fn }"
+          },
+          {
+            "name": "checkFileType",
+            "line": 64,
+            "kind": "module.exports = { fn }"
+          },
+          {
+            "name": "handleXmlUpload",
+            "line": 72,
+            "kind": "module.exports = { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/imageCaptcha.ts",
+        "loc": 54,
+        "exported_units": [
+          {
+            "name": "imageCaptchas.verifyCaptcha",
+            "line": 31,
+            "kind": "attached export method"
+          },
+          {
+            "name": "imageCaptchas",
+            "line": 13,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/keyServer.ts",
+        "loc": 20,
+        "exported_units": [
+          {
+            "name": "serveKeyFiles",
+            "line": 9,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/languages.ts",
+        "loc": 74,
+        "exported_units": [
+          {
+            "name": "getLanguageList",
+            "line": 10,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/likeProductReviews.ts",
+        "loc": 65,
+        "exported_units": [
+          {
+            "name": "productReviews",
+            "line": 14,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/logfileServer.ts",
+        "loc": 20,
+        "exported_units": [
+          {
+            "name": "serveLogFiles",
+            "line": 9,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/login.ts",
+        "loc": 85,
+        "exported_units": [
+          {
+            "name": "login",
+            "line": 20,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/memory.ts",
+        "loc": 27,
+        "exported_units": [
+          {
+            "name": "addMemory",
+            "line": 10,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "getMemories",
+            "line": 22,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/metrics.ts",
+        "loc": 232,
+        "exported_units": [
+          {
+            "name": "observeRequestMetricsMiddleware",
+            "line": 39,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "observeFileUploadMetricsMiddleware",
+            "line": 55,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "serveMetrics",
+            "line": 66,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "observeMetrics",
+            "line": 77,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/nftMint.ts",
+        "loc": 46,
+        "exported_units": [
+          {
+            "name": "nftMintListener",
+            "line": 11,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "walletNFTVerify",
+            "line": 31,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/order.ts",
+        "loc": 207,
+        "exported_units": [
+          {
+            "name": "placeOrder",
+            "line": 33,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "calculateApplicableDiscount",
+            "line": 178
+          }
+        ]
+      },
+      {
+        "file": "routes/orderHistory.ts",
+        "loc": 39,
+        "exported_units": [
+          {
+            "name": "orderHistory",
+            "line": 11,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "allOrders",
+            "line": 25,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "toggleDeliveryStatus",
+            "line": 32,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/payment.ts",
+        "loc": 77,
+        "exported_units": [
+          {
+            "name": "getPaymentMethods",
+            "line": 18,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "getPaymentMethodById",
+            "line": 39,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "delPaymentMethodById",
+            "line": 68,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/premiumReward.ts",
+        "loc": 17,
+        "exported_units": [
+          {
+            "name": "servePremiumContent",
+            "line": 12,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/privacyPolicyProof.ts",
+        "loc": 17,
+        "exported_units": [
+          {
+            "name": "servePrivacyPolicyProof",
+            "line": 12,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/profileImageFileUpload.ts",
+        "loc": 54,
+        "exported_units": [
+          {
+            "name": "fileUpload",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/profileImageUrlUpload.ts",
+        "loc": 42,
+        "exported_units": [
+          {
+            "name": "profileImageUrlUpload",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/quarantineServer.ts",
+        "loc": 20,
+        "exported_units": [
+          {
+            "name": "serveQuarantineFiles",
+            "line": 9,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/recycles.ts",
+        "loc": 26,
+        "exported_units": [
+          {
+            "name": "getRecycleItem",
+            "line": 11,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "blockRecycleItems",
+            "line": 23,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/redirect.ts",
+        "loc": 33,
+        "exported_units": [
+          {
+            "name": "performRedirect",
+            "line": 13,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "isUnintendedRedirect",
+            "line": 27
+          }
+        ]
+      },
+      {
+        "file": "routes/repeatNotification.ts",
+        "loc": 20,
+        "exported_units": [
+          {
+            "name": "repeatNotification",
+            "line": 9,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/resetPassword.ts",
+        "loc": 86,
+        "exported_units": [
+          {
+            "name": "resetPassword",
+            "line": 17,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "verifySecurityAnswerChallenges",
+            "line": 57
+          }
+        ]
+      },
+      {
+        "file": "routes/restoreProgress.ts",
+        "loc": 73,
+        "exported_units": [
+          {
+            "name": "restoreProgress",
+            "line": 12,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "restoreProgressFindIt",
+            "line": 35,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "restoreProgressFixIt",
+            "line": 55,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/saveLoginIp.ts",
+        "loc": 42,
+        "exported_units": [
+          {
+            "name": "saveLoginIp",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/search.ts",
+        "loc": 74,
+        "exported_units": [
+          {
+            "name": "searchProducts",
+            "line": 19,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/securityQuestion.ts",
+        "loc": 33,
+        "exported_units": [
+          {
+            "name": "securityQuestion",
+            "line": 11,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/showProductReviews.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "productReviews",
+            "line": 28,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/trackOrder.ts",
+        "loc": 28,
+        "exported_units": [
+          {
+            "name": "trackOrder",
+            "line": 12,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/updateProductReviews.ts",
+        "loc": 31,
+        "exported_units": [
+          {
+            "name": "productReviews",
+            "line": 14,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/updateUserProfile.ts",
+        "loc": 44,
+        "exported_units": [
+          {
+            "name": "updateUserProfile",
+            "line": 15,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/userProfile.ts",
+        "loc": 78,
+        "exported_units": [
+          {
+            "name": "getUserProfile",
+            "line": 20,
+            "kind": "module.exports (default fn)"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/verify.ts",
+        "loc": 414,
+        "exported_units": [
+          {
+            "name": "emptyUserRegistration",
+            "line": 24,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "forgedFeedbackChallenge",
+            "line": 31,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "captchaBypassChallenge",
+            "line": 40,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "registerAdminChallenge",
+            "line": 53,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "passwordRepeatChallenge",
+            "line": 60,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "accessControlChallenges",
+            "line": 65,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "errorHandlingChallenge",
+            "line": 79,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "jwtChallenges",
+            "line": 84,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "serverSideChallenges",
+            "line": 94,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "databaseRelatedChallenges",
+            "line": 132,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "jwtChallenge",
+            "line": 111
+          },
+          {
+            "name": "hasAlgorithm",
+            "line": 123
+          },
+          {
+            "name": "hasEmail",
+            "line": 128
+          },
+          {
+            "name": "changeProductChallenge",
+            "line": 166
+          },
+          {
+            "name": "feedbackChallenge",
+            "line": 185
+          },
+          {
+            "name": "knownVulnerableComponentChallenge",
+            "line": 195
+          },
+          {
+            "name": "knownVulnerableComponents",
+            "line": 224
+          },
+          {
+            "name": "weirdCryptoChallenge",
+            "line": 241
+          },
+          {
+            "name": "weirdCryptos",
+            "line": 270
+          },
+          {
+            "name": "typosquattingNpmChallenge",
+            "line": 280
+          },
+          {
+            "name": "typosquattingAngularChallenge",
+            "line": 299
+          },
+          {
+            "name": "hiddenImageChallenge",
+            "line": 318
+          },
+          {
+            "name": "supplyChainAttackChallenge",
+            "line": 337
+          },
+          {
+            "name": "eslintScopeVulnIds",
+            "line": 356
+          },
+          {
+            "name": "dlpPastebinDataLeakChallenge",
+            "line": 363
+          },
+          {
+            "name": "csafChallenge",
+            "line": 388
+          },
+          {
+            "name": "dangerousIngredients",
+            "line": 407
+          }
+        ]
+      },
+      {
+        "file": "routes/videoHandler.ts",
+        "loc": 90,
+        "exported_units": [
+          {
+            "name": "getVideo",
+            "line": 18,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "promotionVideo",
+            "line": 50,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "getSubsFromFile",
+            "line": 78
+          },
+          {
+            "name": "videoPath",
+            "line": 84
+          }
+        ]
+      },
+      {
+        "file": "routes/vulnCodeFixes.ts",
+        "loc": 98,
+        "exported_units": [
+          {
+            "name": "readFixes",
+            "line": 19,
+            "kind": "export const fn"
+          },
+          {
+            "name": "serveCodeFixes",
+            "line": 55,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkCorrectFix",
+            "line": 69,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/vulnCodeSnippet.ts",
+        "loc": 120,
+        "exported_units": [
+          {
+            "name": "retrieveCodeSnippet",
+            "line": 33,
+            "kind": "export const fn"
+          },
+          {
+            "name": "serveCodeSnippet",
+            "line": 41,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "retrieveChallengesWithCodeSnippet",
+            "line": 55,
+            "kind": "export const fn"
+          },
+          {
+            "name": "serveChallengesWithCodeSnippet",
+            "line": 60,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "getVerdict",
+            "line": 65,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkVulnLines",
+            "line": 74,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "setStatusCode",
+            "line": 24
+          }
+        ]
+      },
+      {
+        "file": "routes/wallet.ts",
+        "loc": 35,
+        "exported_units": [
+          {
+            "name": "getWalletBalance",
+            "line": 10,
+            "kind": "module.exports.<name>"
+          },
+          {
+            "name": "addWalletBalance",
+            "line": 21,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "routes/web3Wallet.ts",
+        "loc": 32,
+        "exported_units": [
+          {
+            "name": "contractExploitListener",
+            "line": 11,
+            "kind": "module.exports.<name>"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      }
+    ],
+    "lib/*.ts": [
+      {
+        "file": "lib/accuracy.ts",
+        "loc": 69,
+        "exported_units": [
+          {
+            "name": "storeFindItVerdict",
+            "line": 12,
+            "kind": "export const fn"
+          },
+          {
+            "name": "storeFixItVerdict",
+            "line": 16,
+            "kind": "export const fn"
+          },
+          {
+            "name": "calculateFindItAccuracy",
+            "line": 20,
+            "kind": "export const fn"
+          },
+          {
+            "name": "calculateFixItAccuracy",
+            "line": 24,
+            "kind": "export const fn"
+          },
+          {
+            "name": "totalFindItAccuracy",
+            "line": 28,
+            "kind": "export const fn"
+          },
+          {
+            "name": "totalFixItAccuracy",
+            "line": 32,
+            "kind": "export const fn"
+          },
+          {
+            "name": "getFindItAttempts",
+            "line": 36,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "totalAccuracy",
+            "line": 40
+          },
+          {
+            "name": "calculateAccuracy",
+            "line": 52
+          },
+          {
+            "name": "storeVerdict",
+            "line": 61
+          }
+        ]
+      },
+      {
+        "file": "lib/antiCheat.ts",
+        "loc": 165,
+        "exported_units": [
+          {
+            "name": "checkForPreSolveInteractions",
+            "line": 42,
+            "kind": "export const fn"
+          },
+          {
+            "name": "calculateCheatScore",
+            "line": 53,
+            "kind": "export const fn"
+          },
+          {
+            "name": "calculateFindItCheatScore",
+            "line": 81,
+            "kind": "export const fn"
+          },
+          {
+            "name": "calculateFixItCheatScore",
+            "line": 107,
+            "kind": "export const fn"
+          },
+          {
+            "name": "totalCheatScore",
+            "line": 121,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "areCoupled",
+            "line": 125
+          },
+          {
+            "name": "isTrivial",
+            "line": 130
+          },
+          {
+            "name": "previous",
+            "line": 134
+          },
+          {
+            "name": "checkForIdenticalSolvedChallenge",
+            "line": 138
+          }
+        ]
+      },
+      {
+        "file": "lib/botUtils.ts",
+        "loc": 36,
+        "exported_units": [
+          {
+            "name": "productPrice",
+            "line": 12,
+            "kind": "export function"
+          },
+          {
+            "name": "couponCode",
+            "line": 23,
+            "kind": "export function"
+          },
+          {
+            "name": "testFunction",
+            "line": 31,
+            "kind": "export function"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/challengeUtils.ts",
+        "loc": 121,
+        "exported_units": [
+          {
+            "name": "solveIf",
+            "line": 21,
+            "kind": "export const fn"
+          },
+          {
+            "name": "solve",
+            "line": 27,
+            "kind": "export const fn"
+          },
+          {
+            "name": "sendNotification",
+            "line": 43,
+            "kind": "export const fn"
+          },
+          {
+            "name": "sendCodingChallengeNotification",
+            "line": 63,
+            "kind": "export const fn"
+          },
+          {
+            "name": "notSolved",
+            "line": 75,
+            "kind": "export const fn"
+          },
+          {
+            "name": "findChallengeByName",
+            "line": 77,
+            "kind": "export const fn"
+          },
+          {
+            "name": "findChallengeById",
+            "line": 88,
+            "kind": "export const fn"
+          },
+          {
+            "name": "solveFindIt",
+            "line": 99,
+            "kind": "export const fn"
+          },
+          {
+            "name": "solveFixIt",
+            "line": 111,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/codingChallenges.ts",
+        "loc": 112,
+        "exported_units": [
+          {
+            "name": "findFilesWithCodeChallenges",
+            "line": 18,
+            "kind": "export const fn"
+          },
+          {
+            "name": "getCodeChallenges",
+            "line": 97,
+            "kind": "export function"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "getCodeChallengesFromFile",
+            "line": 46
+          },
+          {
+            "name": "getCodingChallengeFromFileContent",
+            "line": 58
+          }
+        ]
+      },
+      {
+        "file": "lib/config.types.ts",
+        "loc": 138,
+        "exported_units": [],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/insecurity.ts",
+        "loc": 201,
+        "exported_units": [
+          {
+            "name": "hash",
+            "line": 43,
+            "kind": "export const fn"
+          },
+          {
+            "name": "hmac",
+            "line": 44,
+            "kind": "export const fn"
+          },
+          {
+            "name": "cutOffPoisonNullByte",
+            "line": 46,
+            "kind": "export const fn"
+          },
+          {
+            "name": "isAuthorized",
+            "line": 54,
+            "kind": "export const fn"
+          },
+          {
+            "name": "denyAll",
+            "line": 55,
+            "kind": "export const fn"
+          },
+          {
+            "name": "authorize",
+            "line": 56,
+            "kind": "export const fn"
+          },
+          {
+            "name": "verify",
+            "line": 57,
+            "kind": "export const fn"
+          },
+          {
+            "name": "decode",
+            "line": 58,
+            "kind": "export const fn"
+          },
+          {
+            "name": "sanitizeHtml",
+            "line": 60,
+            "kind": "export const fn"
+          },
+          {
+            "name": "sanitizeLegacy",
+            "line": 61,
+            "kind": "export const fn"
+          },
+          {
+            "name": "sanitizeFilename",
+            "line": 62,
+            "kind": "export const fn"
+          },
+          {
+            "name": "sanitizeSecure",
+            "line": 63,
+            "kind": "export const fn"
+          },
+          {
+            "name": "userEmailFrom",
+            "line": 95,
+            "kind": "export const fn"
+          },
+          {
+            "name": "generateCoupon",
+            "line": 99,
+            "kind": "export const fn"
+          },
+          {
+            "name": "discountFromCoupon",
+            "line": 104,
+            "kind": "export const fn"
+          },
+          {
+            "name": "isRedirectAllowed",
+            "line": 135,
+            "kind": "export const fn"
+          },
+          {
+            "name": "deluxeToken",
+            "line": 151,
+            "kind": "export const fn"
+          },
+          {
+            "name": "isAccounting",
+            "line": 156,
+            "kind": "export const fn"
+          },
+          {
+            "name": "isDeluxe",
+            "line": 167,
+            "kind": "export const fn"
+          },
+          {
+            "name": "isCustomer",
+            "line": 172,
+            "kind": "export const fn"
+          },
+          {
+            "name": "appendUserId",
+            "line": 177,
+            "kind": "export const fn"
+          },
+          {
+            "name": "updateAuthenticatedUsers",
+            "line": 188,
+            "kind": "export const fn"
+          },
+          {
+            "name": "authenticatedUsers.put",
+            "line": 75,
+            "kind": "export object method"
+          },
+          {
+            "name": "authenticatedUsers.get",
+            "line": 79,
+            "kind": "export object method"
+          },
+          {
+            "name": "authenticatedUsers.tokenOf",
+            "line": 82,
+            "kind": "export object method"
+          },
+          {
+            "name": "authenticatedUsers.from",
+            "line": 85,
+            "kind": "export object method"
+          },
+          {
+            "name": "authenticatedUsers.updateFrom",
+            "line": 89,
+            "kind": "export object method"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "hasValidFormat",
+            "line": 119
+          }
+        ]
+      },
+      {
+        "file": "lib/is-docker.ts",
+        "loc": 31,
+        "exported_units": [
+          {
+            "name": "isDocker",
+            "line": 25,
+            "kind": "export function"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "hasDockerEnv",
+            "line": 8
+          },
+          {
+            "name": "hasDockerCGroup",
+            "line": 17
+          }
+        ]
+      },
+      {
+        "file": "lib/is-heroku.ts",
+        "loc": 4,
+        "exported_units": [
+          {
+            "name": "default(is-heroku)",
+            "line": 4,
+            "kind": "export default arrow"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/is-windows.ts",
+        "loc": 6,
+        "exported_units": [
+          {
+            "name": "isWindows",
+            "line": 4,
+            "kind": "export function"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/logger.ts",
+        "loc": 13,
+        "exported_units": [],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/noUpdate.ts",
+        "loc": 53,
+        "exported_units": [
+          {
+            "name": "makeKeyNonUpdatable",
+            "line": 17,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/utils.ts",
+        "loc": 234,
+        "exported_units": [
+          {
+            "name": "queryResultToJson",
+            "line": 27,
+            "kind": "export const fn"
+          },
+          {
+            "name": "isUrl",
+            "line": 37,
+            "kind": "export const fn"
+          },
+          {
+            "name": "startsWith",
+            "line": 41,
+            "kind": "export const fn"
+          },
+          {
+            "name": "endsWith",
+            "line": 43,
+            "kind": "export const fn"
+          },
+          {
+            "name": "contains",
+            "line": 45,
+            "kind": "export const fn"
+          },
+          {
+            "name": "containsEscaped",
+            "line": 47,
+            "kind": "export const fn"
+          },
+          {
+            "name": "containsOrEscaped",
+            "line": 51,
+            "kind": "export const fn"
+          },
+          {
+            "name": "unquote",
+            "line": 55,
+            "kind": "export const fn"
+          },
+          {
+            "name": "trunc",
+            "line": 63,
+            "kind": "export const fn"
+          },
+          {
+            "name": "version",
+            "line": 68,
+            "kind": "export const fn"
+          },
+          {
+            "name": "ctfFlag",
+            "line": 89,
+            "kind": "export const fn"
+          },
+          {
+            "name": "toMMMYY",
+            "line": 96,
+            "kind": "export const fn"
+          },
+          {
+            "name": "toISO8601",
+            "line": 102,
+            "kind": "export const fn"
+          },
+          {
+            "name": "extractFilename",
+            "line": 113,
+            "kind": "export const fn"
+          },
+          {
+            "name": "downloadToFile",
+            "line": 121,
+            "kind": "export const fn"
+          },
+          {
+            "name": "jwtFrom",
+            "line": 130,
+            "kind": "export const fn"
+          },
+          {
+            "name": "randomHexString",
+            "line": 145,
+            "kind": "export const fn"
+          },
+          {
+            "name": "getChallengeEnablementStatus",
+            "line": 158,
+            "kind": "export function"
+          },
+          {
+            "name": "isChallengeEnabled",
+            "line": 192,
+            "kind": "export function"
+          },
+          {
+            "name": "parseJsonCustom",
+            "line": 197,
+            "kind": "export const fn"
+          },
+          {
+            "name": "toSimpleIpAddress",
+            "line": 211,
+            "kind": "export const fn"
+          },
+          {
+            "name": "getErrorMessage",
+            "line": 221,
+            "kind": "export const fn"
+          },
+          {
+            "name": "matchesSystemIniFile",
+            "line": 226,
+            "kind": "export const fn"
+          },
+          {
+            "name": "matchesEtcPasswdFile",
+            "line": 231,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "isGitpod",
+            "line": 23
+          },
+          {
+            "name": "getCtfKey",
+            "line": 78
+          }
+        ]
+      },
+      {
+        "file": "lib/webhook.ts",
+        "loc": 41,
+        "exported_units": [
+          {
+            "name": "notify",
+            "line": 18,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      }
+    ],
+    "models/*.ts": [
+      {
+        "file": "models/address.ts",
+        "loc": 75,
+        "exported_units": [
+          {
+            "name": "AddressModelInit",
+            "line": 30,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/basket.ts",
+        "loc": 49,
+        "exported_units": [
+          {
+            "name": "BasketModelInit",
+            "line": 29,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/basketitem.ts",
+        "loc": 49,
+        "exported_units": [
+          {
+            "name": "BasketItemModelInit",
+            "line": 26,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/captcha.ts",
+        "loc": 39,
+        "exported_units": [
+          {
+            "name": "CaptchaModelInit",
+            "line": 23,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/card.ts",
+        "loc": 71,
+        "exported_units": [
+          {
+            "name": "CardModelInit",
+            "line": 27,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/challenge.ts",
+        "loc": 64,
+        "exported_units": [
+          {
+            "name": "ChallengeModelInit",
+            "line": 35,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/complaint.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "ComplaintModelInit",
+            "line": 27,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/delivery.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "DeliveryModelInit",
+            "line": 27,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/feedback.ts",
+        "loc": 76,
+        "exported_units": [
+          {
+            "name": "FeedbackModelInit",
+            "line": 29,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [
+          {
+            "name": "feedback.set(comment)",
+            "line": 42,
+            "kind": "model setter"
+          },
+          {
+            "name": "feedback.set(rating)",
+            "line": 61,
+            "kind": "model setter"
+          }
+        ],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/imageCaptcha.ts",
+        "loc": 46,
+        "exported_units": [
+          {
+            "name": "ImageCaptchaModelInit",
+            "line": 26,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/index.ts",
+        "loc": 62,
+        "exported_units": [],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/memory.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "MemoryModelInit",
+            "line": 27,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/privacyRequests.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "PrivacyRequestModelInit",
+            "line": 25,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/product.ts",
+        "loc": 71,
+        "exported_units": [
+          {
+            "name": "ProductModelInit",
+            "line": 34,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [
+          {
+            "name": "product.set(description)",
+            "line": 45,
+            "kind": "model setter"
+          }
+        ],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/quantity.ts",
+        "loc": 59,
+        "exported_units": [
+          {
+            "name": "QuantityModelInit",
+            "line": 27,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/recycle.ts",
+        "loc": 54,
+        "exported_units": [
+          {
+            "name": "RecycleModelInit",
+            "line": 29,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/relations.ts",
+        "loc": 145,
+        "exported_units": [
+          {
+            "name": "relationsInit",
+            "line": 21,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/securityAnswer.ts",
+        "loc": 57,
+        "exported_units": [
+          {
+            "name": "SecurityAnswerModelInit",
+            "line": 27,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [
+          {
+            "name": "securityAnswer.set(answer)",
+            "line": 45,
+            "kind": "model setter"
+          }
+        ],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/securityQuestion.ts",
+        "loc": 43,
+        "exported_units": [
+          {
+            "name": "SecurityQuestionModelInit",
+            "line": 24,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/user.ts",
+        "loc": 144,
+        "exported_units": [
+          {
+            "name": "UserModelInit",
+            "line": 37,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [
+          {
+            "name": "user.set(username)",
+            "line": 48,
+            "kind": "model setter"
+          },
+          {
+            "name": "user.set(email)",
+            "line": 60,
+            "kind": "model setter"
+          },
+          {
+            "name": "user.set(password)",
+            "line": 76,
+            "kind": "model setter"
+          },
+          {
+            "name": "user.set(role)",
+            "line": 86,
+            "kind": "model setter"
+          },
+          {
+            "name": "user.hook(afterValidate)",
+            "line": 129,
+            "kind": "model hook"
+          }
+        ],
+        "internal_helpers": []
+      },
+      {
+        "file": "models/wallet.ts",
+        "loc": 51,
+        "exported_units": [
+          {
+            "name": "WalletModelInit",
+            "line": 25,
+            "kind": "export { fn }"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      }
+    ],
+    "server.ts": [
+      {
+        "file": "server.ts",
+        "loc": 733,
+        "exported_units": [
+          {
+            "name": "start",
+            "line": 694,
+            "kind": "export function"
+          },
+          {
+            "name": "close",
+            "line": 720,
+            "kind": "export function"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "collectDurationPromise",
+            "line": 140
+          }
+        ]
+      }
+    ],
+    "lib/startup/*.ts (outside nyc.include)": [
+      {
+        "file": "lib/startup/cleanupFtpFolder.ts",
+        "loc": 21,
+        "exported_units": [
+          {
+            "name": "cleanupFtpFolder",
+            "line": 11,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/startup/customizeApplication.ts",
+        "loc": 116,
+        "exported_units": [
+          {
+            "name": "customizeApplication",
+            "line": 12,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "customizeLogo",
+            "line": 40
+          },
+          {
+            "name": "customizeChatbotAvatar",
+            "line": 44
+          },
+          {
+            "name": "customizeHackingInstructorAvatar",
+            "line": 49
+          },
+          {
+            "name": "customizeFavicon",
+            "line": 54
+          },
+          {
+            "name": "customizePromotionVideo",
+            "line": 65
+          },
+          {
+            "name": "customizePromotionSubtitles",
+            "line": 69
+          },
+          {
+            "name": "retrieveCustomFile",
+            "line": 73
+          },
+          {
+            "name": "customizeTitle",
+            "line": 83
+          },
+          {
+            "name": "customizeTheme",
+            "line": 94
+          },
+          {
+            "name": "customizeCookieConsentBanner",
+            "line": 105
+          }
+        ]
+      },
+      {
+        "file": "lib/startup/customizeEasterEgg.ts",
+        "loc": 48,
+        "exported_units": [
+          {
+            "name": "customizeEasterEgg",
+            "line": 11,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "replaceImagePath",
+            "line": 26
+          },
+          {
+            "name": "replaceThreeJsTitleTag",
+            "line": 37
+          }
+        ]
+      },
+      {
+        "file": "lib/startup/registerWebsocketEvents.ts",
+        "loc": 56,
+        "exported_units": [
+          {
+            "name": "registerWebsocketEvents",
+            "line": 19,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/startup/restoreOverwrittenFilesWithOriginals.ts",
+        "loc": 36,
+        "exported_units": [
+          {
+            "name": "restoreOverwrittenFilesWithOriginals",
+            "line": 14,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": [
+          {
+            "name": "exists",
+            "line": 12
+          }
+        ]
+      },
+      {
+        "file": "lib/startup/validateChatBot.ts",
+        "loc": 42,
+        "exported_units": [
+          {
+            "name": "validateChatBot",
+            "line": 11,
+            "kind": "export function"
+          },
+          {
+            "name": "checkIntentWithFunctionHandlerExists",
+            "line": 29,
+            "kind": "export const fn"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/startup/validateConfig.ts",
+        "loc": 185,
+        "exported_units": [
+          {
+            "name": "checkYamlSchema",
+            "line": 55,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkMinimumRequiredNumberOfProducts",
+            "line": 68,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkUnambiguousMandatorySpecialProducts",
+            "line": 77,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkNecessaryExtraKeysOnSpecialProducts",
+            "line": 93,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkUniqueSpecialOnProducts",
+            "line": 107,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkMinimumRequiredNumberOfMemories",
+            "line": 120,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkUnambiguousMandatorySpecialMemories",
+            "line": 129,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkSpecialMemoriesHaveNoUserAssociated",
+            "line": 144,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkUniqueSpecialOnMemories",
+            "line": 156,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkForIllogicalCombos",
+            "line": 168,
+            "kind": "export const fn"
+          },
+          {
+            "name": "validateConfig",
+            "line": 27,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/startup/validateDependencies.ts",
+        "loc": 37,
+        "exported_units": [
+          {
+            "name": "validateDependencies",
+            "line": 12,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/startup/validateDependenciesBasic.ts",
+        "loc": 18,
+        "exported_units": [
+          {
+            "name": "validateIfDependencyCheckerIsInstalled",
+            "line": 8,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      },
+      {
+        "file": "lib/startup/validatePreconditions.ts",
+        "loc": 129,
+        "exported_units": [
+          {
+            "name": "checkIfRunningOnSupportedNodeVersion",
+            "line": 47,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkIfRunningOnSupportedOS",
+            "line": 62,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkIfRunningOnSupportedCPU",
+            "line": 72,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkIfDomainReachable",
+            "line": 82,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkIfPortIsAvailable",
+            "line": 98,
+            "kind": "export const fn"
+          },
+          {
+            "name": "checkIfRequiredFileExists",
+            "line": 117,
+            "kind": "export const fn"
+          },
+          {
+            "name": "validatePreconditions",
+            "line": 22,
+            "kind": "default export ident"
+          }
+        ],
+        "model_hooks": [],
+        "internal_helpers": []
+      }
+    ]
+  }
+}

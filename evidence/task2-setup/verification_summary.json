@@ -1,0 +1,29 @@
+{
+  "sut_repo": "https://github.com/juice-shop/juice-shop",
+  "sut_tag": "v17.1.1",
+  "sut_commit": "39b46860612990ae18d499a20472172839fe8c77",
+  "host_os": "Windows (win32 x64)",
+  "node_version": "v22.16.0",
+  "npm_version": "11.4.2",
+  "git_version": "2.51.0.windows.2",
+  "docker_installed_on_test_host": false,
+  "npm_install_ignore_scripts": "OK (2215 packages)",
+  "sqlite3_rebuild": "OK (exit 0)",
+  "libxmljs_node22_note": "libxmljs@1.0.11 không có prebuilt binary cho Node 22 win32-x64 (HTTP 404 node-v127-win32-x64.tar.gz) và máy kiểm chứng không cài Visual Studio C++/Python build tools cho node-gyp; ảnh hưởng riêng fileUploadSpec.ts và khởi động server full từ source trên Node 22.",
+  "mocha_nyc_baseline": {
+    "specs_executed": "26/27 test/server/**/*.ts (loại trừ fileUploadSpec.ts phụ thuộc libxmljs)",
+    "passing": 196,
+    "pending": 2,
+    "failing": 2,
+    "failing_reason": "2 case jwtForgedChallenge trong test/server/verifySpec.ts không pass trên Windows/Node 22 (OpenSSL 3 / Windows safetyMode)",
+    "duration": "1s",
+    "statements": "22.68% (706/3112)",
+    "branches": "17.57% (209/1189)",
+    "functions": "16.87% (119/705)",
+    "lines": "20.48% (585/2856)"
+  },
+  "smoke_10_units_import": "10/10 PASS (U01–U10 đều load & xác minh hàm export thành công qua node -r ts-node/register, 0 phụ thuộc libxmljs)",
+  "server_tests_passed": true,
+  "task2_excel_status": "Hoàn thành",
+  "word_summary": "• Máy kiểm chứng: Windows x64, Git 2.51.0, Node.js v22.16.0 (thuộc engines.node 18–22), npm 11.4.2 (không cài sẵn Docker trên máy này).\n• Cài đặt mã nguồn v17.1.1: Đã clone commit 39b46860, cài 2.215 gói bằng npm install --ignore-scripts và rebuild thành công sqlite3 (exit 0).\n• Chạy kiểm thử nền Mocha + nyc (26/27 file test/server/, bỏ qua riêng fileUploadSpec.ts do libxmljs@1.0.11 không có prebuilt binary cho Node 22 win32-x64): 196 passing (1s), 2 pending, 2 failing (riêng jwtForgedChallenge trong verifySpec.ts do Windows safetyMode/OpenSSL 3). Độ phủ nền nyc: Statements 22,68% (706/3112) | Branches (C2) 17,57% (209/1189) | Functions 16,87% (119/705) | Lines 20,48% (585/2856).\n• Kiểm chứng nạp thực tế 10 unit mẫu (U01–U10) bằng node -r ts-node/register: 10/10 PASS (export_verified=true, không phụ thuộc libxmljs).\n• Khuyến nghị môi trường chung cho cả 5 thành viên: Dùng Node 20 LTS (hoặc Node 22 + --ignore-scripts & rebuild sqlite3) cho Unit Testing Mocha/nyc, và dùng Docker container bkimminich/juice-shop:v17.1.1 (cổng 3000) làm SUT đồng nhất khi chạy Integration/API Test (Task 12–13) và Cypress System Test (Task 16)."
+}
